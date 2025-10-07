@@ -12453,24 +12453,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\lehon\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\phong\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\lehon\\Downloads\\DEMOCSDL\\Web_Food_Net\\Web_Food_Net\\FootNet\\FootNet.csproj",
+      "projectUniqueName": "F:\\Project\\csharp\\FoodOrder-AspNetCore\\FootNet\\FootNet.csproj",
       "projectName": "FootNet",
-      "projectPath": "C:\\Users\\lehon\\Downloads\\DEMOCSDL\\Web_Food_Net\\Web_Food_Net\\FootNet\\FootNet.csproj",
-      "packagesPath": "C:\\Users\\lehon\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\lehon\\Downloads\\DEMOCSDL\\Web_Food_Net\\Web_Food_Net\\FootNet\\obj\\",
+      "projectPath": "F:\\Project\\csharp\\FoodOrder-AspNetCore\\FootNet\\FootNet.csproj",
+      "packagesPath": "C:\\Users\\phong\\.nuget\\packages\\",
+      "outputPath": "F:\\Project\\csharp\\FoodOrder-AspNetCore\\FootNet\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\lehon\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Users\\phong\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -12491,6 +12486,11 @@
         "warnAsError": [
           "NU1605"
         ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
       }
     },
     "frameworks": {
@@ -12551,7 +12551,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.400\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.317\\RuntimeIdentifierGraph.json"
       }
     }
   },
